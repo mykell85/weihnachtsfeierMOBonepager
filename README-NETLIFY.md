@@ -20,3 +20,6 @@ Netlify Blobs speichert den gemeinsamen kleinen Spielstand, mit Versionsprüfung
 Version 1.3: korrigierte Portraits Simon/Peter, Schneefall, animierte Kaminillustration, warme Farben und Kontrastkorrekturen.
 
 Version 1.4: überarbeitete Aufgabenpools und Überschrift. Bestehende offene Aufgaben aus v1.3 können noch gespeichert sein; für einen frischen Test die Runde im Organisationsbereich zurücksetzen (löscht Punkte, Aufgaben und Teams).
+
+## v1.5 Countdown
+Freischaltung am 28.11.2026 um 11:15 Uhr MEZ. Vorher blendet die Webseite alle Inhalte aus und die State-Funktion verweigert Spielzugriffe (HTTP 423). Statische Dateien bleiben technisch abrufbar; kein vertraulicher Inhaltsschutz. Der Countdown nutzt die Serverzeit. Keine neue Umgebungsvariable nötig.

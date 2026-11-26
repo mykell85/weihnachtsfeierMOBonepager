@@ -3,20 +3,14 @@ export const MISSIONS = [
   {
     "id": "m01",
     "title": "Nordpol-Hotline",
-    "desc": "Überlegt euch als Team einen originellen Weihnachtswunsch. Eine Person spricht ihn als kurze fiktive Nachricht an den Weihnachtsmann ein.",
+    "desc": "Überlegt euch als Team einen originellen Weihnachtswunsch. Ruft den Weihnachtsmann unter 0351 – 488 2412 an und hinterlasst euren Weihnachtswunsch.",
     "points": 3
   },
   {
     "id": "m02",
     "title": "Weihnachts-Comeback",
-    "desc": "Formuliert gemeinsam einen Weihnachtsgruß an jemanden, zu dem lange kein Kontakt bestand. Ein freiwilliges Teammitglied verschickt ihn.",
+    "desc": "Formuliert gemeinsam einen Weihnachtsgruß an jemanden, zu dem lange kein Kontakt bestand. Verschickt ihn per WhatsApp inklusive eines Gruppenfotos.",
     "points": 3
-  },
-  {
-    "id": "m03",
-    "title": "Nikolaus-Karriere",
-    "desc": "Entwerft gemeinsam eine absurde Bewerbung als Nikolaus auf dem Weihnachtsmarkt und tragt sie überzeugend vor.",
-    "points": 5
   },
   {
     "id": "m04",
@@ -28,18 +22,6 @@ export const MISSIONS = [
     "id": "m05",
     "title": "Weihnachtsdichter",
     "desc": "Schreibt gemeinsam ein lustiges Weihnachtsgedicht im Reimschema ABAB und tragt es vor.",
-    "points": 4
-  },
-  {
-    "id": "m06",
-    "title": "Weihnachtswerbung",
-    "desc": "Dreht einen maximal 15-sekündigen Werbespot für einen normalen Gegenstand und verkauft ihn als Weihnachtsprodukt des Jahres.",
-    "points": 4
-  },
-  {
-    "id": "m07",
-    "title": "Weihnachts-Pressekonferenz",
-    "desc": "Eine Person spielt den Weihnachtsmann. Die anderen stellen drei absurde Pressefragen.",
     "points": 4
   },
   {
@@ -57,20 +39,14 @@ export const MISSIONS = [
   {
     "id": "m10",
     "title": "Falsche Bescherung",
-    "desc": "Sucht gemeinsam einen beliebigen Gegenstand aus. Überreicht ihn als offizielles Weihnachtsgeschenk mit einer kurzen feierlichen Rede.",
+    "desc": "Sucht gemeinsam einen beliebigen Gegenstand aus. Überreicht ihn einer fremden Person als offizielles Weihnachtsgeschenk mit einer kurzen feierlichen Rede.",
     "points": 3
   },
   {
     "id": "m11",
     "title": "Advents-Sprachnachricht",
-    "desc": "Entwerft gemeinsam eine dramatische Advents-Sprachnachricht und nehmt sie auf. Versenden ist freiwillig.",
+    "desc": "Entwerft gemeinsam eine dramatische Advents-Sprachnachricht, nehmt sie auf und schickt sie in eine Familien-WhatsApp-Gruppe.",
     "points": 3
-  },
-  {
-    "id": "m12",
-    "title": "Neue Familientradition",
-    "desc": "Erfindet gemeinsam eine absurde, harmlose Weihnachtsregel und präsentiert sie als angeblich uralte Familientradition.",
-    "points": 4
   },
   {
     "id": "m13",
@@ -97,12 +73,6 @@ export const MISSIONS = [
     "points": 4
   },
   {
-    "id": "m17",
-    "title": "Frohe Weihnachten, falscher Moment",
-    "desc": "Spielt gemeinsam ein kurzes Telefonat, bei dem jemand völlig überraschend frohe Weihnachten wünscht. Mindestens 20 Sekunden ernst bleiben.",
-    "points": 4
-  },
-  {
     "id": "m18",
     "title": "Geschenkberatung",
     "desc": "Ein Teammitglied fragt freiwillig jemanden außerhalb des Teams nach einer Geschenkidee für einen Erwachsenen, der angeblich schon alles hat.",
@@ -115,22 +85,10 @@ export const MISSIONS = [
     "points": 4
   },
   {
-    "id": "m20",
-    "title": "Glühwein-Kritiker",
-    "desc": "Lasst jemanden außerhalb des Teams euer Getränk von 1–10 bewerten und begründen.",
-    "points": 3
-  },
-  {
     "id": "m21",
     "title": "Weihnachtsstatus",
     "desc": "Gestaltet gemeinsam einen maximal kitschigen Weihnachtsstatus oder eine Story. Zeigt ihn der Gruppe; öffentliches Posten ist freiwillig.",
     "points": 4
-  },
-  {
-    "id": "m22",
-    "title": "Weihnachtsmarkt-Reportage",
-    "desc": "Dreht als Team eine 30-sekündige, möglichst absurde Reportage über den heutigen Weihnachtsausflug.",
-    "points": 5
   },
   {
     "id": "m23",
@@ -143,6 +101,12 @@ export const MISSIONS = [
     "title": "Weihnachtsquiz",
     "desc": "Erfindet fünf Weihnachtsquizfragen und stellt sie einem anderen Team. Mindestens drei Antworten müssen richtig sein.",
     "points": 5
+  },
+  {
+    "id": "m25",
+    "title": "Weihnachts-Cocktail",
+    "desc": "Erfindet als Team ein Rezept für einen Weihnachts-Cocktail. Gebt ihm einen festlichen Namen und präsentiert eure Zutaten und die Zubereitung.",
+    "points": 4
   }
 ];
 export const GROUP = [
@@ -162,7 +126,7 @@ export const GROUP = [
  ['Schneeballgeschichte','Eine Person beginnt eine Weihnachtsgeschichte. Reihum ergänzt jeder einen Satz.'],
  ['Festtags-Trinkspruch','Erfindet gemeinsam einen Trinkspruch und stoßt mit euren Getränken an.'],
  ['Wichtelpreise','Vergebt gemeinsam drei lustige, wohlwollende Ehrenpreise für den bisherigen Tag.']
-].map(([title,desc],i)=>({id:'g'+i,title,desc}));
+].map(([title,desc],i)=>({id:'g'+i,title,desc})).filter(x=>!['g4','g5','g8','g11','g14','g15'].includes(x.id));
 const songs=[
  ['O Tannenbaum','O Tannenbaum, o Tannenbaum,\nwie grün sind deine Blätter!\nDu grünst nicht nur zur Sommerzeit,\nnein, auch im Winter, wenn es schneit.\nO Tannenbaum, o Tannenbaum,\nwie grün sind deine Blätter!'],
  ['O du fröhliche','O du fröhliche, o du selige,\ngnadenbringende Weihnachtszeit!\nWelt ging verloren, Christ ist geboren:\nFreue, freue dich, o Christenheit!'],

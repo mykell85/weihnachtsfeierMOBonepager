@@ -4,6 +4,9 @@ import {initial,apply} from '../../public/game.js';
 const reply=(status,data)=>Response.json(data,{status,headers:{'Cache-Control':'no-store'}});
 const authorized=pin=>{const secret=process.env.ORGANIZER_PIN;if(!secret||typeof pin!=='string')return false;const a=Buffer.from(pin),b=Buffer.from(secret);return a.length===b.length&&timingSafeEqual(a,b)};
 export default async request=>{
+ const now=Date.now(),opens=Date.parse('2026-11-28T11:15:00+01:00');
+ if(request.method==='GET'&&new URL(request.url).searchParams.has('launch'))return reply(200,{now,opens});
+ if(now<opens)return reply(423,{error:'Die Weihnachtswelt öffnet am Samstag um 11:15 Uhr.',opens});
  try{
  const store=getStore({name:'mob-weihnachtswelt-v1',consistency:'strong'});
  const entry=await store.getWithMetadata('round',{type:'json'});const state=entry?.data||initial();
